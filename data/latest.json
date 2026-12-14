@@ -1,1 +1,1 @@
-{"timestamp":1797241725,"cpu_percent":2.9,"memory_percent":61.2,"disk_used_percent":55,"disk_free_gb":7,"load1":0.12,"net_rx_bps":8004,"net_tx_bps":2407,"temp_c":null,"extra_metric":0,"extra_label":"zombie_processes","environment":"apple","mood":"sleeping"}
+{"timestamp":1797242054,"cpu_percent":1.1,"memory_percent":56.0,"disk_used_percent":55,"disk_free_gb":7,"load1":0.04,"net_rx_bps":1911,"net_tx_bps":1640,"temp_c":null,"extra_metric":0,"extra_label":"zombie_processes","environment":"apple","mood":"sleeping"}
