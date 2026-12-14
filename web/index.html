@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SysPet | Your computer has feelings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mood="offline">
+  <main class="wrap">
+
+    <header class="top">
+      <div>
+        <p class="eyebrow">System health companion</p>
+        <h1>SysPet<span class="dot">.</span></h1>
+        <p class="tagline">Your computer has feelings.</p>
+      </div>
+      <div class="live"><span class="live-dot"></span>LIVE MONITOR</div>
+    </header>
+
+    <!-- Pet + status -->
+    <section class="hero">
+      <article class="card pet">
+        <div id="creature"></div>
+        <div id="face" class="face">(x_x)</div>
+        <div id="mood" class="mood">OFFLINE</div>
+        <div id="sentence" class="sentence" dir="auto"></div>
+        <div id="updated" class="updated">Waiting for data...</div>
+      </article>
+
+      <article class="card status">
+        <p class="label">System status</p>
+        <h2 id="status-title">Connecting...</h2>
+        <p id="status-detail" class="muted">Waiting for the first measurement.</p>
+
+        <hr>
+
+        <p class="label accent">The Brain · 30 min forecast</p>
+        <h3 id="prediction">No prediction yet</h3>
+        <p id="reason" class="muted">The brain has not run yet.</p>
+      </article>
+    </section>
+
+    <!-- Live numbers -->
+    <section class="metrics">
+      <article class="card metric">
+        <p class="label">CPU</p>
+        <p id="cpu" class="value">—</p>
+        <div class="bar"><div id="cpu-bar" class="fill"></div></div>
+      </article>
+      <article class="card metric">
+        <p class="label">Memory</p>
+        <p id="memory" class="value">—</p>
+        <div class="bar"><div id="memory-bar" class="fill"></div></div>
+      </article>
+      <article class="card metric">
+        <p class="label">Disk used</p>
+        <p id="disk" class="value">—</p>
+        <div class="bar"><div id="disk-bar" class="fill"></div></div>
+      </article>
+      <article class="card metric">
+        <p class="label">Load avg</p>
+        <p id="load" class="value">—</p>
+        <p class="sub">1 minute</p>
+      </article>
+      <article class="card metric">
+        <p class="label">Network RX</p>
+        <p id="rx" class="value">—</p>
+        <p class="sub">bytes / second</p>
+      </article>
+      <article class="card metric">
+        <p class="label">Network TX</p>
+        <p id="tx" class="value">—</p>
+        <p class="sub">bytes / second</p>
+      </article>
+      <article class="card metric">
+        <p class="label">Free disk</p>
+        <p id="free" class="value">—</p>
+        <p class="sub">available</p>
+      </article>
+      <article class="card metric">
+        <p id="extra-label" class="label">Extra metric</p>
+        <p id="extra" class="value">—</p>
+        <p class="sub">Temperature: <span id="temp">—</span></p>
+      </article>
+    </section>
+
+    <!-- Alerts, security, recent samples -->
+    <section class="lists">
+      <article class="card">
+        <p class="label">Last 5 alerts</p>
+        <ul id="alerts" class="log"><li>Loading...</li></ul>
+      </article>
+      <article class="card">
+        <p class="label">Guard Dog events</p>
+        <ul id="security" class="log"><li>Loading...</li></ul>
+      </article>
+      <article class="card">
+        <p class="label">Recent samples</p>
+        <div id="history" class="samples"><span class="muted">No samples yet.</span></div>
+      </article>
+    </section>
+
+    <footer class="foot">
+      <button id="refresh" type="button">Refresh now</button>
+      <a class="btn" href="/report" target="_blank">Open last-hour report</a>
+    </footer>
+
+  </main>
+  <script src="creature.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

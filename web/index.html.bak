@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SysPet | Your computer has feelings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">SYSTEM HEALTH COMPANION</p>
+        <h1>SysPet<span>.</span></h1>
+        <p class="sub">Your computer has feelings.</p>
+      </div>
+      <div class="live"><i></i> LIVE MONITOR</div>
+    </header>
+
+    <section class="hero">
+      <div class="pet-card">
+        <div class="pet-aura"></div>
+        <div id="face" class="face">(^_^)</div>
+        <h2 id="mood">Happy</h2>
+        <p id="sentence">كله تمام يا معلم!</p>
+        <small id="updated">Waiting for collector…</small>
+      </div>
+
+      <div class="status-card">
+        <p class="eyebrow">SYSTEM STATUS</p>
+        <h2 id="status-title">Connecting…</h2>
+        <p id="status-detail">Waiting for the first measurement.</p>
+        <div class="prediction">
+          <span>THE BRAIN · 30 MIN FORECAST</span>
+          <strong id="prediction">Waiting for history…</strong>
+          <p id="reason">The Brain needs several samples.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <article class="metric">
+        <span>CPU</span>
+        <strong id="cpu">—</strong>
+        <div class="bar"><i id="cpu-bar"></i></div>
+      </article>
+      <article class="metric">
+        <span>MEMORY</span>
+        <strong id="memory">—</strong>
+        <div class="bar"><i id="memory-bar"></i></div>
+      </article>
+      <article class="metric">
+        <span>DISK USED</span>
+        <strong id="disk">—</strong>
+        <div class="bar"><i id="disk-bar"></i></div>
+      </article>
+      <article class="metric">
+        <span>LOAD AVG</span>
+        <strong id="load">—</strong>
+        <small>1 minute</small>
+      </article>
+      <article class="metric">
+        <span>NETWORK RX</span>
+        <strong id="rx">—</strong>
+        <small>bytes / second</small>
+      </article>
+      <article class="metric">
+        <span>NETWORK TX</span>
+        <strong id="tx">—</strong>
+        <small>bytes / second</small>
+      </article>
+      <article class="metric">
+        <span>FREE DISK</span>
+        <strong id="free">—</strong>
+        <small>GB available</small>
+      </article>
+      <article class="metric">
+        <span>EXTRA METRIC</span>
+        <strong id="extra">—</strong>
+        <small id="extra-label">VM-compatible metric</small>
+      </article>
+    </section>
+
+    <section class="lower">
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">RECENT ACTIVITY</p>
+            <h3>Alerts</h3>
+          </div>
+          <span>LAST 5</span>
+        </div>
+        <ul id="alerts">
+          <li>Waiting for alerts…</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">GUARD DOG</p>
+            <h3>Security events</h3>
+          </div>
+          <span>LAST 5</span>
+        </div>
+        <ul id="security">
+          <li>No events loaded.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="panel report">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">YOUR LAST SAMPLES</p>
+          <h3>Recent CPU &amp; memory</h3>
+        </div>
+        <button id="refresh" type="button">Refresh now</button>
+      </div>
+      <div id="history" class="history">Waiting for measurements…</div>
+      <p class="note">
+        Measurements are from the Ubuntu environment where SysPet is running. In a VM, this means the VM, not necessarily the whole Mac.
+      </p>
+    </section>
+
+    <footer>SYSPET · BUILT WITH BASH, LINUX, HTML, CSS &amp; JAVASCRIPT</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
