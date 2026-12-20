@@ -1,1 +1,1 @@
-{"timestamp":1797241686,"status":"stable","samples":120,"horizon_minutes":30,"reason":"No metric is heading for its warning level within the next 30 minutes (CPU now 0.7%, normal 0.7%)."}
+{"timestamp":1797242046,"status":"stable","samples":120,"horizon_minutes":30,"reason":"No metric is heading for its warning level within the next 30 minutes (CPU now 1.0%, normal 1.0%)."}
